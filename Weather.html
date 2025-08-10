@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-container" id="app">
+      <div class="weather-card fade-in">
+        <h1 class="app-title">🌤️ Weather App</h1>
+        <input type="text" class="city-input" placeholder="Search city name" />
+        <button class="search-btn">Search</button>
+        <div class="weather-main">
+          <img
+            src="https://openweathermap.org/img/wn/01d@2x.png"
+            class="weather-icon"
+            alt="Weather Icon"
+          />
+          <h2 class="temperature">
+            <span id="temp">0.0</span>°<span id="unit">C</span>
+          </h2>
+          <p class="weather-description">Clear Sky</p>
+        </div>
+
+        <div class="weather-details">
+          <div class="detail-box">
+            <p>Date</p>
+            <span>dd/mm/yyyy</span>
+          </div>
+          <div class="detail-box">
+            <p>Humidity</p>
+            <span>0%</span>
+          </div>
+          <div class="detail-box">
+            <p>Wind</p>
+            <span>0 m/s</span>
+          </div>
+          <div class="detail-box">
+            <p>Pressure</p>
+            <span>0 hPa</span>
+          </div>
+        </div>
+
+        <button class="unit-toggle" onclick="toggleUnit()">Toggle °C/°F</button>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
